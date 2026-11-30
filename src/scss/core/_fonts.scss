@@ -1,0 +1,10 @@
+@import "../abstractions/mixins/index";
+
+@include font-face(
+  "SofiaProRegular",
+  "../fonts/SofiaProRegular"
+);
+@include font-face(
+  "SuisseIntl-Regular",
+  "../fonts/SuisseIntl-Regular"
+);

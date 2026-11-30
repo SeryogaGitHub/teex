@@ -1,0 +1,268 @@
+.describe-benefits{
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, $cream 0%, rgba($cream, 0.18) 43.05%, rgba($cream, 0) 100%);
+
+  &:after{
+    content: "";
+    position: absolute;
+    bottom: -10vw;
+    height: 60vw;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(0deg, #F9F0E5 0%, rgba(249, 240, 229, 0.18) 43.05%, rgba(249, 240, 229, 0) 100%);
+    z-index: 1;
+  }
+
+  & > *{
+    position: relative;
+    z-index: 2;
+  }
+
+  h2{
+    margin-bottom: 88px;
+
+    @include m(1024px){
+      margin-bottom: 26px;
+    }
+  }
+
+  h4{
+    font-size: 20px;
+    line-height: 36px;
+    letter-spacing: 3%;
+    font-family: $f;
+
+    @include m(1024px){
+      font-size: 15px;
+      line-height: 18px;
+    }
+  }
+
+  h4, h6{
+    color: #868787;
+  }
+
+  .slick-track{
+    display: flex;
+    align-items: center;
+  }
+
+  .list{
+    max-width: 600px;
+
+    @include m(1024px){
+      margin: 60px auto 0;
+    }
+
+    @include m(420px){
+      padding: 0;
+    }
+
+    li{
+      display: flex;
+
+      @include m(1024px){
+        flex-direction: column;
+        align-items: center;
+        margin: auto;
+      }
+
+      & + li{
+        margin-top: 20px;
+      }
+    }
+
+    h3{
+      margin-bottom: 18px;
+    }
+
+    p{
+      @include m(1024px){
+        line-height: 18px;
+        letter-spacing: 3%;
+      }
+    }
+  }
+
+  .circle-icon{
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+
+    @include mmin(1025px){
+      margin-top: -10px;
+      margin-right: 32px;
+    }
+
+    @include m(1024px){
+      margin-bottom: 16px;
+    }
+  }
+
+  .text-slider{
+    display: flex;
+    margin-top: 95px;
+
+    @include m(1024px){
+      flex-direction: column-reverse;
+      margin-top: 42px;
+    }
+
+    .item{
+      @include m(1024px){
+        border-bottom: 1px solid rgba(#C4C4C4, .5);
+        padding: 0 46px 42px;
+        margin-bottom: 30px;
+      }
+
+      @include m(420px){
+        padding: 0 20px 30px;
+      }
+    }
+  }
+
+  .text{
+    flex: 1;
+    padding-right: 80px;
+
+    @include m(1024px){
+      padding-right: initial;
+      text-align: center;
+    }
+  }
+
+  .as-seen-slider{
+    margin: 10px -40px 0;
+
+    @include m(1024px){
+      margin: 5px -14px 0;
+    }
+
+    img{
+      max-height: 54px;
+      margin: auto;
+
+      @include m(1024px){
+        max-height: 32px;
+      }
+    }
+
+    .slide{
+      transition: .3s;
+      padding: 10px 40px;
+
+      @include m(1024px){
+        padding: 10px 14px;
+      }
+
+      &:hover{
+        transform: scale(1.1);
+      }
+    }
+  }
+
+  .inner{
+    margin-right: auto;
+    min-width: 1px;
+
+    @include m(1024px){
+      text-align: center;
+      margin: initial;
+    }
+
+    @include m(420px){
+      padding: 0 20px;
+    }
+  }
+
+  .wrap-loungewear-you{
+    text-align: center;
+    position: relative;
+
+    @include m(1024px){
+      display: inline-flex;
+    }
+
+    @include m(560px){
+      width: 100%;
+    }
+
+    h6{
+      font-family: $f-su;
+      font-size: 13px;
+      line-height: 22px;
+      letter-spacing: 3%;
+      margin-top: 23px;
+    }
+  }
+
+  .slick-arrow{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    path{
+      transition: .3s;
+    }
+
+    &:hover{
+      path{
+        stroke: $black;
+      }
+    }
+  }
+
+  .loungewear-you-slider{
+    min-width: 1px;
+    max-width: 434px;
+
+    @include m(560px){
+      max-width: 100%;
+    }
+  }
+
+  .loungewear-you-preview{
+    position: absolute;
+    width: 70%;
+    left: 0;
+    right: 0;
+    margin: auto;
+    bottom: 10px;
+
+    @include m(1024px){
+      width: 64%;
+    }
+
+    .slick-slide{
+      margin: 0 1.5px;
+    }
+
+    .slick-current{
+      img{
+        outline: 3px solid white;
+        outline-offset: -3px;
+
+        @include m(560px){
+          outline: 2px solid white;
+          outline-offset: -2px;
+        }
+      }
+    }
+
+    .slide{
+      cursor: pointer;
+
+      img{
+        object-fit: cover;
+        width: 32px;
+        height: 32px;
+
+        @include m(560px){
+          width: 22px;
+          height: 22px;
+        }
+      }
+    }
+  }
+}
